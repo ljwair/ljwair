@@ -1,7 +1,11 @@
 const theme = {
  title: "SHUHARI", kanji: "守破離", date: "30 November – 6 December 2026",
  image: "https://raw.githubusercontent.com/ljwair/ljwair/main/aiki-themes/shuhari.png",
- subtitle: "Breaking structures, creating new beginnings."
+ subtitle: "Breaking structures, creating new beginnings.",
+ focus: "This week, we will focus particularly on Ha, the breaking of established structures. Do we actually need to break these patterns? What physical experience prompts our desire for change?",
+ practicePrompt: "Recall a pattern you have recently broken, or identify one in which you currently find yourself. Do you actually need to break it? What physical experience prompts your desire for change? Where and how do you sense it in your body? Explore whether this sensation reflects a genuine need for change or a temporary discomfort. If change is necessary, what concrete action could you take to break the pattern? Observe how your body responds when you begin to act differently.",
+ pageUrl: "https://shinyu-aiki-theme.shinyu-leadership.workers.dev/",
+ updated: "2026-11-30"
 };
 const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shuhari | Shinyu Aiki Leadership Lab</title><style>
 *{box-sizing:border-box}body{margin:0;background:#f7f3eb;color:#25221e;font:18px/1.75 Georgia,serif}main{max-width:920px;margin:auto;padding:32px 22px 64px}header{text-align:center}small{letter-spacing:.18em;font:12px system-ui;color:#8b352b}h1{font-size:clamp(38px,8vw,68px);letter-spacing:.12em;margin:12px 0}h2{font-weight:normal;font-size:30px;line-height:1.3}img{width:100%;display:block;border-radius:4px;margin:24px 0}section{border-top:1px solid #d6c9b8;padding:22px 0}.stages{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center}.kanji{font-size:48px;display:block}.fallback{text-align:center;font-size:64px;letter-spacing:.2em}a{color:#8b352b}footer{text-align:center;font:14px system-ui}@media(max-width:500px){body{font-size:16px}.kanji{font-size:38px}}
